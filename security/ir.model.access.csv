@@ -1,2 +1,4 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_football_football,football.football,model_football_football,base.group_user,1,1,1,1
+access_football_player,football.player,model_football_player,,1,1,1,1
+access_football_team,football.team,model_football_team,,1,1,1,1
+access_football_match,football.match,model_football_match,,1,1,1,1

@@ -1,0 +1,46 @@
+<odoo>
+  <data>
+    <record model="ir.ui.view" id="football.team_list">
+        <field name="name">team list</field>
+        <field name="model">football.team</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="city"/>
+                <field name="budget"/>
+                <field name="coach_id"/>
+                <field name="player_ids"/>
+                <field name="home_match_ids"/>
+                <field name="away_match_ids"/>
+            </tree>
+        </field>
+    </record>
+       <record model="ir.ui.view" id="football.team_form">
+            <field name="name">team list</field>
+            <field name="model">football.team</field>
+            <field name="arch" type="xml">
+                <form string="team forms">
+                        <sheet>
+                            <group>
+                               <field name="name"/>
+                               <field name="city"/>
+                               <field name="coach_id"/>
+                               <field name="player_ids"/>
+                               <field name="home_match_ids"/>
+                               <field name="away_match_ids"/>
+                            </group>
+                        </sheet>        
+                </form>
+            </field>
+        </record>
+      
+    <record model="ir.actions.act_window" id="action_window_team">
+      <field name="name">Football Teams</field>
+      <field name="res_model">football.team</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem name="Team List" id="football.menu_team_list" parent="football.menu_team"
+              action="action_window_team"/>
+  </data>
+</odoo>

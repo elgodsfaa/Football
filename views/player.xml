@@ -1,0 +1,53 @@
+<odoo>
+    <data>
+        <record model="ir.ui.view" id="football.player_list">
+            <field name="name">player list</field>
+            <field name="model">football.player</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="last_name"/>
+                    <field name="fecha_nac"/>
+                    <field name="shirt_number"/>
+                    <field name="position"/>
+                    <field name="team_id"/>
+                </tree>
+            </field>
+        </record>
+        
+         <record model="ir.ui.view" id="football.player_form">
+            <field name="name">player list</field>
+            <field name="model">football.player</field>
+            <field name="arch" type="xml">
+                <form string="player forms">
+                        <sheet>
+                            <group>
+                                <field name="name"/>
+                                <field name="last_name"/>
+                                <field name="fecha_nac"/>
+                                <field name="shirt_number"/>
+                                <field name="position"/>
+                                <field name="team_id"/>
+                            </group>
+                        </sheet>    
+                        <sheet>
+                            <notebook>
+                                <page string ="player page">
+                                    <field name="match_ids"/>
+                                </page>
+                            </notebook>
+                        </sheet>    
+                </form>
+            </field>
+        </record>
+
+        <record model="ir.actions.act_window" id="action_window_player">
+            <field name="name">Football Players</field>
+            <field name="res_model">football.player</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem name="Player List" id="football.menu_player_list" parent="football.menu_player"
+                  action="action_window_player"/>
+    </data>
+</odoo>

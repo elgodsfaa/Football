@@ -9,7 +9,7 @@ class Team(models.Model):
 
     name = fields.Char(string='Team Name', required=True)
     city = fields.Char(string='City')
-
+    
     # Relationships
     coach_id = fields.Many2one('res.users', string='Coach')
     player_ids = fields.One2many('football.player', 'team_id', string='Players')

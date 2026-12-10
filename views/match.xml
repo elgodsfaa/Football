@@ -1,0 +1,12 @@
+<odoo>
+  <data>
+    <record model="ir.actions.act_window" id="action_window_match">
+      <field name="name">Football Matches</field>
+      <field name="res_model">football.match</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem name="List" id="menu_match_list" parent="football.menu_match"
+              action="action_window_match"/>
+  </data>
+</odoo>
